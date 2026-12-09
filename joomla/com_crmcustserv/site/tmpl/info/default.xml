@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="Request Information">
+        <message>Lead form that creates a Lead in SuiteCRM.</message>
+    </layout>
+</metadata>

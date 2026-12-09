@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+    <name>com_crmcustserv</name>
+    <author>Aspen Olmsted</author>
+    <creationDate>2026-12-09</creationDate>
+    <copyright>Copyright (C) 2026 Alliance.biz. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>0.1.4</version>
+    <description>COM_CRMCUSTSERV_XML_DESCRIPTION</description>
+    <namespace path="src">Alliance\Component\Crmcustserv</namespace>
+    <scriptfile>script.php</scriptfile>
+
+    <files folder="site">
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <folder>language</folder>
+    </files>
+
+    <administration>
+        <menu>COM_CRMCUSTSERV</menu>
+        <files folder="admin">
+            <filename>config.xml</filename>
+            <folder>services</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+            <folder>language</folder>
+        </files>
+    </administration>
+
+    <updateservers>
+        <server type="extension" priority="1" name="CRMCustServ Updates">https://alliance.biz/joomla/updates/crmcustserv.xml</server>
+    </updateservers>
+</extension>

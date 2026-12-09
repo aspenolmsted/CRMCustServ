@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <fieldset name="suitecrm" label="COM_CRMCUSTSERV_SUITECRM_SETTINGS">
+        <field name="suitecrm_url" type="url" label="COM_CRMCUSTSERV_SUITECRM_URL"
+            description="COM_CRMCUSTSERV_SUITECRM_URL_DESC" required="true" />
+        <field name="suitecrm_user" type="text" label="COM_CRMCUSTSERV_SUITECRM_USER" required="true" />
+        <field name="suitecrm_password" type="password" label="COM_CRMCUSTSERV_SUITECRM_PASSWORD" required="true" />
+    </fieldset>
+
+    <fieldset name="leads" label="COM_CRMCUSTSERV_LEAD_SETTINGS">
+        <field name="lead_source" type="text" label="COM_CRMCUSTSERV_LEAD_SOURCE" default="Web Site" />
+        <field name="lead_status" type="text" label="COM_CRMCUSTSERV_LEAD_STATUS" default="New" />
+    </fieldset>
+
+    <fieldset name="cases" label="COM_CRMCUSTSERV_CASE_SETTINGS">
+        <field name="note_visibility" type="list" label="COM_CRMCUSTSERV_NOTE_VISIBILITY"
+            description="COM_CRMCUSTSERV_NOTE_VISIBILITY_DESC" default="portal_only">
+            <option value="portal_only">COM_CRMCUSTSERV_NOTE_PORTAL_ONLY</option>
+            <option value="all">COM_CRMCUSTSERV_NOTE_ALL</option>
+        </field>
+        <field name="default_priority" type="list" label="COM_CRMCUSTSERV_DEFAULT_PRIORITY" default="P2">
+            <option value="P1">High</option>
+            <option value="P2">Medium</option>
+            <option value="P3">Low</option>
+        </field>
+    </fieldset>
+
+    <fieldset name="kb" label="COM_CRMCUSTSERV_KB_SETTINGS">
+        <field name="kb_status" type="text" label="COM_CRMCUSTSERV_KB_STATUS"
+            description="COM_CRMCUSTSERV_KB_STATUS_DESC" default="published_public" />
+    </fieldset>
+
+    <fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL">
+        <field name="rules" type="rules" label="JCONFIG_PERMISSIONS_LABEL" filter="rules"
+            validate="rules" component="com_crmcustserv" section="component" />
+    </fieldset>
+</config>
